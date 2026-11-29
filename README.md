@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/parapetdns/.github/main/assets/wordmark-dark.svg">
+    <img src="https://raw.githubusercontent.com/parapetdns/.github/main/assets/wordmark.svg" alt="Parapet" width="260">
+  </picture>
+</p>
+
 # Parapet Blocklists
 
 Definitions for the blocklists available in [Parapet](https://parapetdns.com), and the
