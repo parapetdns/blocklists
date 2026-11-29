@@ -1,0 +1,11 @@
+{
+  "id": "hagezi-normal",
+  "name": "HaGeZi Normal",
+  "description": "Multi NORMAL: all-round protection",
+  "website": "https://github.com/hagezi/dns-blocklists",
+  "category": "general",
+  "kind": "block",
+  "source": {
+    "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/multi-onlydomains.txt"
+  }
+}

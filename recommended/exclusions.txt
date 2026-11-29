@@ -1,0 +1,16 @@
+# Parapet Recommended: entries removed from the community sources because
+# blocking them breaks common sites and apps.
+# "example.com" removes that exact name; "*.example.com" removes it and every subdomain.
+*.espncdn.com
+*.fonts.gstatic.com
+graph.facebook.com
+graph.instagram.com
+i.instagram.com
+*.megaphone.fm
+*.pdst.fm
+*.pinimg.com
+*.pscrb.fm
+s.youtube.com
+*.scdn.co
+*.typekit.net
+*.windowsupdate.com

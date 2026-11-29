@@ -1,0 +1,11 @@
+{
+  "id": "hagezi-pro-plus",
+  "name": "HaGeZi Pro++",
+  "description": "Pro++: stronger blocking, more false positives",
+  "website": "https://github.com/hagezi/dns-blocklists",
+  "category": "general",
+  "kind": "block",
+  "source": {
+    "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/pro.plus-onlydomains.txt"
+  }
+}

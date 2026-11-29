@@ -1,0 +1,134 @@
+{
+  "lists": [
+    {
+      "id": "1hosts-lite",
+      "name": "1Hosts Lite",
+      "description": "Lightweight ads, trackers and malware blocking",
+      "website": "https://github.com/badmojr/1Hosts",
+      "category": "general",
+      "kind": "block",
+      "source": {
+        "url": "https://raw.githubusercontent.com/badmojr/1Hosts/master/Lite/domains.wildcards"
+      },
+      "entries": 102259,
+      "updatedOn": "2026-11-29T17:59:24Z"
+    },
+    {
+      "id": "hagezi-light",
+      "name": "HaGeZi Light",
+      "description": "Light: ads and trackers with very few false positives",
+      "website": "https://github.com/hagezi/dns-blocklists",
+      "category": "general",
+      "kind": "block",
+      "source": {
+        "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/light-onlydomains.txt"
+      },
+      "entries": 80530,
+      "updatedOn": "2026-11-29T17:59:24Z"
+    },
+    {
+      "id": "hagezi-normal",
+      "name": "HaGeZi Normal",
+      "description": "Multi NORMAL: all-round protection",
+      "website": "https://github.com/hagezi/dns-blocklists",
+      "category": "general",
+      "kind": "block",
+      "source": {
+        "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/multi-onlydomains.txt"
+      },
+      "entries": 180102,
+      "updatedOn": "2026-11-29T17:59:24Z"
+    },
+    {
+      "id": "hagezi-pro-plus",
+      "name": "HaGeZi Pro++",
+      "description": "Pro++: stronger blocking, more false positives",
+      "website": "https://github.com/hagezi/dns-blocklists",
+      "category": "general",
+      "kind": "block",
+      "source": {
+        "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/pro.plus-onlydomains.txt"
+      },
+      "entries": 261470,
+      "updatedOn": "2026-11-29T17:59:24Z"
+    },
+    {
+      "id": "hagezi-pro",
+      "name": "HaGeZi Pro",
+      "description": "Pro: more ads, trackers, malware and scams",
+      "website": "https://github.com/hagezi/dns-blocklists",
+      "category": "general",
+      "kind": "block",
+      "source": {
+        "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/pro-onlydomains.txt"
+      },
+      "entries": 230523,
+      "updatedOn": "2026-11-29T17:59:24Z"
+    },
+    {
+      "id": "hagezi-tif",
+      "name": "HaGeZi Threat Intelligence Feeds",
+      "description": "Malware, phishing and scam infrastructure",
+      "website": "https://github.com/hagezi/dns-blocklists",
+      "category": "security",
+      "kind": "block",
+      "source": {
+        "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/tif-onlydomains.txt"
+      },
+      "entries": 877274,
+      "updatedOn": "2026-11-29T17:59:24Z"
+    },
+    {
+      "id": "hagezi-ultimate",
+      "name": "HaGeZi Ultimate",
+      "description": "Ultimate: maximum blocking, expect breakage",
+      "website": "https://github.com/hagezi/dns-blocklists",
+      "category": "general",
+      "kind": "block",
+      "source": {
+        "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/ultimate-onlydomains.txt"
+      },
+      "entries": 284615,
+      "updatedOn": "2026-11-29T17:59:24Z"
+    },
+    {
+      "id": "oisd-big",
+      "name": "OISD Big",
+      "description": "Broad general-purpose blocklist",
+      "website": "https://oisd.nl",
+      "category": "general",
+      "kind": "block",
+      "source": {
+        "url": "https://big.oisd.nl/domainswild2"
+      },
+      "entries": 219401,
+      "updatedOn": "2026-11-29T17:59:24Z"
+    },
+    {
+      "id": "oisd-small",
+      "name": "OISD Small",
+      "description": "Smaller general-purpose blocklist with fewer false positives",
+      "website": "https://oisd.nl",
+      "category": "general",
+      "kind": "block",
+      "source": {
+        "url": "https://small.oisd.nl/domainswild2"
+      },
+      "entries": 63906,
+      "updatedOn": "2026-11-29T17:59:24Z"
+    },
+    {
+      "id": "parapet-recommended",
+      "name": "Parapet Recommended",
+      "description": "Parapet's starting point for blocking ads, trackers and telemetry. Combines an established community list with Parapet's own additions, and removes entries known to break popular sites and apps.",
+      "website": "https://github.com/parapetdns/blocklists",
+      "category": "general",
+      "kind": "block",
+      "source": {
+        "url": "https://raw.githubusercontent.com/parapetdns/blocklists/main/dist/parapet-recommended.txt"
+      },
+      "entries": 81711,
+      "updatedOn": "2026-11-29T17:59:24Z"
+    }
+  ]
+}

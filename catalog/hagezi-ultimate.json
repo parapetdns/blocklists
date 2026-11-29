@@ -1,0 +1,11 @@
+{
+  "id": "hagezi-ultimate",
+  "name": "HaGeZi Ultimate",
+  "description": "Ultimate: maximum blocking, expect breakage",
+  "website": "https://github.com/hagezi/dns-blocklists",
+  "category": "general",
+  "kind": "block",
+  "source": {
+    "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/ultimate-onlydomains.txt"
+  }
+}

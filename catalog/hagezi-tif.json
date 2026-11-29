@@ -1,0 +1,11 @@
+{
+  "id": "hagezi-tif",
+  "name": "HaGeZi Threat Intelligence Feeds",
+  "description": "Malware, phishing and scam infrastructure",
+  "website": "https://github.com/hagezi/dns-blocklists",
+  "category": "security",
+  "kind": "block",
+  "source": {
+    "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/tif-onlydomains.txt"
+  }
+}

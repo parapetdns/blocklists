@@ -1,0 +1,11 @@
+{
+  "id": "oisd-small",
+  "name": "OISD Small",
+  "description": "Smaller general-purpose blocklist with fewer false positives",
+  "website": "https://oisd.nl",
+  "category": "general",
+  "kind": "block",
+  "source": {
+    "url": "https://small.oisd.nl/domainswild2"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "sources": [
+    {
+      "name": "StevenBlack Unified hosts",
+      "website": "https://github.com/StevenBlack/hosts",
+      "license": "MIT",
+      "url": "https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts",
+      "format": "hosts"
+    }
+  ]
+}

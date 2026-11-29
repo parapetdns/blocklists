@@ -1,0 +1,11 @@
+{
+  "id": "1hosts-lite",
+  "name": "1Hosts Lite",
+  "description": "Lightweight ads, trackers and malware blocking",
+  "website": "https://github.com/badmojr/1Hosts",
+  "category": "general",
+  "kind": "block",
+  "source": {
+    "url": "https://raw.githubusercontent.com/badmojr/1Hosts/master/Lite/domains.wildcards"
+  }
+}

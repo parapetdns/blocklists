@@ -1,0 +1,11 @@
+{
+  "id": "oisd-big",
+  "name": "OISD Big",
+  "description": "Broad general-purpose blocklist",
+  "website": "https://oisd.nl",
+  "category": "general",
+  "kind": "block",
+  "source": {
+    "url": "https://big.oisd.nl/domainswild2"
+  }
+}
