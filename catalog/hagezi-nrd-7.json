@@ -1,0 +1,11 @@
+{
+  "id": "hagezi-nrd-7",
+  "name": "HaGeZi NRD 7-day",
+  "description": "Newly registered domains from the last week: common source of scams and malware",
+  "website": "https://github.com/hagezi/nrd",
+  "category": "security",
+  "kind": "block",
+  "source": {
+    "url": "https://raw.githubusercontent.com/hagezi/nrd/main/domains/nrd7.txt"
+  }
+}
