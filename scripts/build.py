@@ -135,6 +135,7 @@ def build():
         "# https://github.com/parapetdns/blocklists",
         f"# Entries: {len(out)}",
         "# Sources: " + ", ".join(f"{s['name']} ({s['license']})" for s in sources) + ", Parapet additions",
+        "# License: GPL-3.0 (derived from the sources above)",
         "# Each domain also blocks its subdomains.",
     ]
     DIST.mkdir(exist_ok=True)

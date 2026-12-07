@@ -28,12 +28,19 @@ its subdomains.
 
 Built from:
 
-1. The sources in `recommended/sources.json` (currently StevenBlack Unified hosts, MIT).
+1. The sources in `recommended/sources.json`: [HaGeZi](https://github.com/hagezi/dns-blocklists)
+   Multi PRO and Threat Intelligence Feeds (medium), both GPL-3.0.
 2. Cleanup: invalid names, local and reserved TLDs, and names under TLDs that IANA
    does not list are dropped.
 3. Exclusions: `example.com` removes that exact name, `*.example.com` removes it and
    every subdomain.
 4. Additions from `recommended/additions.txt`.
+
+### License
+
+`dist/parapet-recommended.txt` is derived from HaGeZi's lists and is distributed under
+[GPL-3.0](https://github.com/hagezi/dns-blocklists/blob/main/LICENSE), the same license
+as its sources. Credit for the source data goes to HaGeZi.
 
 ## Contributing
 

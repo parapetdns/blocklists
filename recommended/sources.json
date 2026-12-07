@@ -1,11 +1,18 @@
 {
   "sources": [
     {
-      "name": "StevenBlack Unified hosts",
-      "website": "https://github.com/StevenBlack/hosts",
-      "license": "MIT",
-      "url": "https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts",
-      "format": "hosts"
+      "name": "HaGeZi Multi PRO",
+      "website": "https://github.com/hagezi/dns-blocklists",
+      "license": "GPL-3.0",
+      "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/pro-onlydomains.txt",
+      "format": "domains"
+    },
+    {
+      "name": "HaGeZi Threat Intelligence Feeds (medium)",
+      "website": "https://github.com/hagezi/dns-blocklists",
+      "license": "GPL-3.0",
+      "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/tif.medium-onlydomains.txt",
+      "format": "domains"
     }
   ]
 }

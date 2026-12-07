@@ -1,7 +1,7 @@
 {
   "id": "parapet-recommended",
   "name": "Parapet Recommended",
-  "description": "Parapet's starting point for blocking ads, trackers and telemetry. Combines an established community list with Parapet's own additions, and removes entries known to break popular sites and apps.",
+  "description": "Parapet's starting point for blocking ads, trackers, telemetry, malware and phishing. Combines HaGeZi's Multi PRO and Threat Intelligence (medium) lists with Parapet's own additions, and removes entries known to break popular sites and apps.",
   "website": "https://github.com/parapetdns/blocklists",
   "category": "general",
   "kind": "block",
