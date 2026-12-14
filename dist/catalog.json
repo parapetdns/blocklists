@@ -23,8 +23,8 @@
       "source": {
         "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/light-onlydomains.txt"
       },
-      "entries": 91009,
-      "updatedOn": "2026-12-13T19:56:29Z"
+      "entries": 91306,
+      "updatedOn": "2026-12-14T22:38:50Z"
     },
     {
       "id": "hagezi-normal",
@@ -36,8 +36,8 @@
       "source": {
         "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/multi-onlydomains.txt"
       },
-      "entries": 175033,
-      "updatedOn": "2026-12-13T19:56:29Z"
+      "entries": 178683,
+      "updatedOn": "2026-12-14T22:38:50Z"
     },
     {
       "id": "hagezi-nrd-7",
@@ -49,8 +49,8 @@
       "source": {
         "url": "https://raw.githubusercontent.com/hagezi/nrd/main/domains/nrd7.txt"
       },
-      "entries": 2109809,
-      "updatedOn": "2026-12-13T19:56:29Z"
+      "entries": 1530616,
+      "updatedOn": "2026-12-14T22:38:50Z"
     },
     {
       "id": "hagezi-pro-plus",
@@ -62,8 +62,8 @@
       "source": {
         "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/pro.plus-onlydomains.txt"
       },
-      "entries": 247884,
-      "updatedOn": "2026-12-13T19:56:29Z"
+      "entries": 251098,
+      "updatedOn": "2026-12-14T22:38:50Z"
     },
     {
       "id": "hagezi-pro",
@@ -75,8 +75,8 @@
       "source": {
         "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/pro-onlydomains.txt"
       },
-      "entries": 233808,
-      "updatedOn": "2026-12-13T19:56:29Z"
+      "entries": 237143,
+      "updatedOn": "2026-12-14T22:38:50Z"
     },
     {
       "id": "hagezi-tif",
@@ -88,8 +88,8 @@
       "source": {
         "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/tif-onlydomains.txt"
       },
-      "entries": 836688,
-      "updatedOn": "2026-12-13T19:56:29Z"
+      "entries": 836320,
+      "updatedOn": "2026-12-14T22:38:50Z"
     },
     {
       "id": "hagezi-ultimate",
@@ -101,8 +101,8 @@
       "source": {
         "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/ultimate-onlydomains.txt"
       },
-      "entries": 272114,
-      "updatedOn": "2026-12-13T19:56:29Z"
+      "entries": 275133,
+      "updatedOn": "2026-12-14T22:38:50Z"
     },
     {
       "id": "oisd-big",
@@ -114,8 +114,8 @@
       "source": {
         "url": "https://big.oisd.nl/domainswild2"
       },
-      "entries": 214029,
-      "updatedOn": "2026-12-13T19:56:29Z"
+      "entries": 218570,
+      "updatedOn": "2026-12-14T22:38:50Z"
     },
     {
       "id": "oisd-small",
@@ -127,8 +127,8 @@
       "source": {
         "url": "https://small.oisd.nl/domainswild2"
       },
-      "entries": 64718,
-      "updatedOn": "2026-12-13T19:56:29Z"
+      "entries": 68754,
+      "updatedOn": "2026-12-14T22:38:50Z"
     },
     {
       "id": "parapet-recommended",
@@ -140,8 +140,8 @@
       "source": {
         "url": "https://raw.githubusercontent.com/parapetdns/blocklists/main/dist/parapet-recommended.txt"
       },
-      "entries": 467052,
-      "updatedOn": "2026-12-13T19:56:29Z"
+      "entries": 470563,
+      "updatedOn": "2026-12-14T22:38:50Z"
     }
   ]
 }
