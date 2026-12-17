@@ -111,7 +111,7 @@ def excluded(d, exact, wild):
     return any(".".join(parts[i:]) in wild for i in range(len(parts) - 1))
 
 
-def build():
+def recommended_domains():
     tlds = {l.strip().lower() for l in fetch(TLDS_URL).splitlines() if l and not l.startswith("#")}
     if len(tlds) < 1000:
         sys.exit("IANA TLD list looks wrong")
@@ -128,8 +128,10 @@ def build():
         domains |= got
     domains = {d for d in domains if d.rsplit(".", 1)[-1] in tlds and not excluded(d, exact, wild)}
     domains |= {r for _, r in read_rules(REC / "additions.txt")}
+    return sources, sorted(domains)
 
-    out = sorted(domains)
+
+def write_recommended(sources, out):
     header = [
         "# Parapet Recommended",
         "# https://github.com/parapetdns/blocklists",
@@ -145,7 +147,10 @@ def build():
     changed = old.split("\n", 3)[3:] != body.split("\n", 3)[3:]
     if changed:
         rec_path.write_text(body)
+    return changed
 
+
+def write_catalog(count, changed):
     prev = {}
     cat_path = DIST / "catalog.json"
     if cat_path.exists():
@@ -155,7 +160,7 @@ def build():
     for f in sorted(CATALOG.glob("*.json")):
         d = json.loads(f.read_text())
         if d["id"] == "parapet-recommended":
-            entries = len(out)
+            entries = count
         else:
             try:
                 entries = sum(1 for _ in parse(fetch(d["source"]["url"])))
@@ -166,6 +171,12 @@ def build():
         updated = p.get("updatedOn") if p.get("entries") == entries and not (d["id"] == "parapet-recommended" and changed) else now
         lists.append({**d, "entries": entries, "updatedOn": updated or now})
     cat_path.write_text(json.dumps({"lists": lists}, indent=2) + "\n")
+
+
+def build():
+    sources, out = recommended_domains()
+    changed = write_recommended(sources, out)
+    write_catalog(len(out), changed)
     print(f"parapet-recommended: {len(out)} domains ({'changed' if changed else 'unchanged'})")
 
 
