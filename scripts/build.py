@@ -168,7 +168,8 @@ def write_catalog(count, changed):
                 print(f"warn: {d['id']}: {e}", file=sys.stderr)
                 entries = prev.get(d["id"], {}).get("entries")
         p = prev.get(d["id"], {})
-        updated = p.get("updatedOn") if p.get("entries") == entries and not (d["id"] == "parapet-recommended" and changed) else now
+        same = p.get("entries") == entries and not (d["id"] == "parapet-recommended" and changed)
+        updated = p.get("updatedOn") if same else now
         lists.append({**d, "entries": entries, "updatedOn": updated or now})
     cat_path.write_text(json.dumps({"lists": lists}, indent=2) + "\n")
 
