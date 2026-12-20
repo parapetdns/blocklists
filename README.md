@@ -50,4 +50,6 @@ as its sources. Credit for the source data goes to HaGeZi.
   issue with the domain and what broke. For other lists, contact the list's maintainer.
 - **Edit locally:** keep `recommended/*.txt` sorted, then run `python3 scripts/build.py --check`.
 
+Brand and customer-copy rules: [BRAND.md](https://github.com/parapetdns/.github/blob/main/BRAND.md).
+
 Support: support@parapetdns.com
