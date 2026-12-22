@@ -14,6 +14,32 @@
       "updatedOn": "2026-11-29T17:59:24Z"
     },
     {
+      "id": "hagezi-doh-vpn-proxy-bypass",
+      "name": "HaGeZi Encrypted DNS, VPN and Proxy",
+      "description": "Blocks encrypted DNS, VPN and proxy services. VPN apps and iCloud Private Relay stop working.",
+      "website": "https://github.com/hagezi/dns-blocklists",
+      "category": "bypass",
+      "kind": "block",
+      "source": {
+        "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/doh-vpn-proxy-bypass-onlydomains.txt"
+      },
+      "entries": 15465,
+      "updatedOn": "2026-12-22T19:53:36Z"
+    },
+    {
+      "id": "hagezi-doh",
+      "name": "HaGeZi Encrypted DNS",
+      "description": "Blocks public encrypted DNS services so browsers and apps keep using your filters. Also turns off iCloud Private Relay.",
+      "website": "https://github.com/hagezi/dns-blocklists",
+      "category": "bypass",
+      "kind": "block",
+      "source": {
+        "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/doh-onlydomains.txt"
+      },
+      "entries": 3588,
+      "updatedOn": "2026-12-22T19:53:36Z"
+    },
+    {
       "id": "hagezi-light",
       "name": "HaGeZi Light",
       "description": "Light: ads and trackers with very few false positives",
@@ -23,8 +49,8 @@
       "source": {
         "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/light-onlydomains.txt"
       },
-      "entries": 103061,
-      "updatedOn": "2026-12-22T12:41:31Z"
+      "entries": 103021,
+      "updatedOn": "2026-12-22T19:53:36Z"
     },
     {
       "id": "hagezi-normal",
@@ -36,8 +62,8 @@
       "source": {
         "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/multi-onlydomains.txt"
       },
-      "entries": 197017,
-      "updatedOn": "2026-12-22T12:41:31Z"
+      "entries": 196906,
+      "updatedOn": "2026-12-22T19:53:36Z"
     },
     {
       "id": "hagezi-nrd-7",
@@ -62,8 +88,8 @@
       "source": {
         "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/pro.plus-onlydomains.txt"
       },
-      "entries": 266618,
-      "updatedOn": "2026-12-22T12:41:31Z"
+      "entries": 266458,
+      "updatedOn": "2026-12-22T19:53:36Z"
     },
     {
       "id": "hagezi-pro",
@@ -75,8 +101,8 @@
       "source": {
         "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/pro-onlydomains.txt"
       },
-      "entries": 239478,
-      "updatedOn": "2026-12-22T12:41:31Z"
+      "entries": 239320,
+      "updatedOn": "2026-12-22T19:53:36Z"
     },
     {
       "id": "hagezi-tif",
@@ -88,8 +114,8 @@
       "source": {
         "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/tif-onlydomains.txt"
       },
-      "entries": 879949,
-      "updatedOn": "2026-12-22T12:41:31Z"
+      "entries": 878322,
+      "updatedOn": "2026-12-22T19:53:36Z"
     },
     {
       "id": "hagezi-ultimate",
@@ -101,8 +127,8 @@
       "source": {
         "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/ultimate-onlydomains.txt"
       },
-      "entries": 293874,
-      "updatedOn": "2026-12-22T12:41:31Z"
+      "entries": 293695,
+      "updatedOn": "2026-12-22T19:53:36Z"
     },
     {
       "id": "oisd-big",
@@ -114,8 +140,8 @@
       "source": {
         "url": "https://big.oisd.nl/domainswild2"
       },
-      "entries": 217270,
-      "updatedOn": "2026-12-22T12:41:31Z"
+      "entries": 217600,
+      "updatedOn": "2026-12-22T19:53:36Z"
     },
     {
       "id": "oisd-small",
@@ -127,8 +153,8 @@
       "source": {
         "url": "https://small.oisd.nl/domainswild2"
       },
-      "entries": 69291,
-      "updatedOn": "2026-12-22T12:41:31Z"
+      "entries": 69364,
+      "updatedOn": "2026-12-22T19:53:36Z"
     },
     {
       "id": "parapet-recommended",
@@ -140,8 +166,8 @@
       "source": {
         "url": "https://raw.githubusercontent.com/parapetdns/blocklists/main/dist/parapet-recommended.txt"
       },
-      "entries": 493886,
-      "updatedOn": "2026-12-22T12:41:31Z"
+      "entries": 492553,
+      "updatedOn": "2026-12-22T19:53:36Z"
     }
   ]
 }
