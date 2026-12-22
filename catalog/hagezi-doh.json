@@ -1,0 +1,11 @@
+{
+  "id": "hagezi-doh",
+  "name": "HaGeZi Encrypted DNS",
+  "description": "Blocks public encrypted DNS services so browsers and apps keep using your filters. Also turns off iCloud Private Relay.",
+  "website": "https://github.com/hagezi/dns-blocklists",
+  "category": "bypass",
+  "kind": "block",
+  "source": {
+    "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/doh-onlydomains.txt"
+  }
+}

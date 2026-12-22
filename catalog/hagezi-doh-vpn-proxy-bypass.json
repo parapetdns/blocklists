@@ -1,0 +1,11 @@
+{
+  "id": "hagezi-doh-vpn-proxy-bypass",
+  "name": "HaGeZi Encrypted DNS, VPN and Proxy",
+  "description": "Blocks encrypted DNS, VPN and proxy services. VPN apps and iCloud Private Relay stop working.",
+  "website": "https://github.com/hagezi/dns-blocklists",
+  "category": "bypass",
+  "kind": "block",
+  "source": {
+    "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/doh-vpn-proxy-bypass-onlydomains.txt"
+  }
+}
