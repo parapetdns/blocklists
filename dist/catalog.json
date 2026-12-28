@@ -23,8 +23,8 @@
       "source": {
         "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/doh-vpn-proxy-bypass-onlydomains.txt"
       },
-      "entries": 15396,
-      "updatedOn": "2026-12-27T11:47:57Z"
+      "entries": 15383,
+      "updatedOn": "2026-12-28T14:16:28Z"
     },
     {
       "id": "hagezi-doh",
@@ -36,8 +36,8 @@
       "source": {
         "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/doh-onlydomains.txt"
       },
-      "entries": 3572,
-      "updatedOn": "2026-12-27T11:47:57Z"
+      "entries": 3569,
+      "updatedOn": "2026-12-28T14:16:28Z"
     },
     {
       "id": "hagezi-light",
@@ -49,8 +49,8 @@
       "source": {
         "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/light-onlydomains.txt"
       },
-      "entries": 100919,
-      "updatedOn": "2026-12-27T11:47:57Z"
+      "entries": 101095,
+      "updatedOn": "2026-12-28T14:16:28Z"
     },
     {
       "id": "hagezi-normal",
@@ -62,8 +62,8 @@
       "source": {
         "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/multi-onlydomains.txt"
       },
-      "entries": 195902,
-      "updatedOn": "2026-12-27T11:47:57Z"
+      "entries": 195924,
+      "updatedOn": "2026-12-28T14:16:28Z"
     },
     {
       "id": "hagezi-nrd-7",
@@ -88,8 +88,8 @@
       "source": {
         "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/pro.plus-onlydomains.txt"
       },
-      "entries": 276548,
-      "updatedOn": "2026-12-27T11:47:57Z"
+      "entries": 280041,
+      "updatedOn": "2026-12-28T14:16:28Z"
     },
     {
       "id": "hagezi-pro",
@@ -140,8 +140,8 @@
       "source": {
         "url": "https://big.oisd.nl/domainswild2"
       },
-      "entries": 218744,
-      "updatedOn": "2026-12-27T11:47:57Z"
+      "entries": 219474,
+      "updatedOn": "2026-12-28T14:16:28Z"
     },
     {
       "id": "oisd-small",
@@ -153,8 +153,8 @@
       "source": {
         "url": "https://small.oisd.nl/domainswild2"
       },
-      "entries": 70227,
-      "updatedOn": "2026-12-27T11:47:57Z"
+      "entries": 70692,
+      "updatedOn": "2026-12-28T14:16:28Z"
     },
     {
       "id": "parapet-recommended",
@@ -166,8 +166,8 @@
       "source": {
         "url": "https://raw.githubusercontent.com/parapetdns/blocklists/main/dist/parapet-recommended.txt"
       },
-      "entries": 467721,
-      "updatedOn": "2026-12-27T11:47:57Z"
+      "entries": 463498,
+      "updatedOn": "2026-12-28T14:16:28Z"
     }
   ]
 }
