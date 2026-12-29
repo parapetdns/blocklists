@@ -10,6 +10,7 @@ shell reports and GitHub Actions workflows.
 - `recommended/`: inputs of Parapet Recommended: `sources.json` (community lists),
   `additions.txt` (extra domains) and `exclusions.txt` (entries removed from the sources).
 - `dist/`: built output, `parapet-recommended.txt` and `catalog.json` (entry counts, update times).
+- `docs/`: `notes.md`, notes on how the build and the reports behave.
 - `scripts/`: `build.py` (check and build), `check-redundant.sh`, `check-nxdomain.sh`.
 - `.github/workflows/`: `build.yml` and two weekly reports.
 
