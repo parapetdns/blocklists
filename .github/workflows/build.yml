@@ -32,6 +32,8 @@ jobs:
         startsWith(github.event.head_commit.message, 'chore: rebuild lists'))
     needs: check
     runs-on: ubuntu-latest
+    # The deploy key is a secret of this environment, which only main may use.
+    environment: dist
     steps:
       - uses: actions/checkout@v7
         with:

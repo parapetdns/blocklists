@@ -67,8 +67,14 @@ always makes a commit. This is expected.
 ## How the build pushes dist/
 
 The build job in `build.yml` commits `dist/` as `github-actions[bot]` with the message
-`chore: rebuild lists` and pushes it with a deploy key that has write access. The private
-key is the repository secret `DIST_DEPLOY_KEY`; the workflow token is read-only.
+`chore: rebuild lists` and pushes it with a deploy key that has write access. The workflow
+token is read-only.
+
+The private key is the secret `DIST_DEPLOY_KEY` of the GitHub environment `dist`, not a
+repository secret. The build job runs in that environment, and the environment's branch
+rule allows only `main`. A workflow on any other branch cannot read the key, so it cannot
+push past the required check (see "Protection of main"). A manual run of the build from
+another branch fails at the build job for the same reason.
 
 - A push made with a deploy key starts workflows, unlike a push made with the workflow
   token. The build job is skipped for a push whose newest commit message starts with
@@ -77,8 +83,9 @@ key is the repository secret `DIST_DEPLOY_KEY`; the workflow token is read-only.
 - Do not start the message of another commit with `chore: rebuild lists`: a push to `main`
   ending in such a commit is not built until the next build.
 - A pull request runs only the check job and uses no secret.
-- To replace the key: add a new deploy key with write access, set `DIST_DEPLOY_KEY` to its
-  private key, then delete the old deploy key.
+- To replace the key: add a new deploy key with write access, set the secret
+  `DIST_DEPLOY_KEY` of the `dist` environment to its private key, then delete the old
+  deploy key. Do not add the key as a repository secret.
 
 ## Protection of main
 
