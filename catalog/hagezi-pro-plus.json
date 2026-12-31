@@ -6,6 +6,6 @@
   "category": "general",
   "kind": "block",
   "source": {
-    "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/pro.plus-onlydomains.txt"
+    "url": "https://hagezi-mirror.dnsbunker.org/wildcard/pro.plus-onlydomains.txt"
   }
 }
