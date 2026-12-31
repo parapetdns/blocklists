@@ -6,6 +6,6 @@
   "category": "security",
   "kind": "block",
   "source": {
-    "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/tif-onlydomains.txt"
+    "url": "https://hagezi-mirror.dnsbunker.org/wildcard/tif-onlydomains.txt"
   }
 }

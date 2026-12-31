@@ -6,6 +6,6 @@
   "category": "security",
   "kind": "block",
   "source": {
-    "url": "https://raw.githubusercontent.com/hagezi/nrd/main/domains/nrd7.txt"
+    "url": "https://hagezi-mirror.dnsbunker.org/domains/nrd7.txt"
   }
 }
