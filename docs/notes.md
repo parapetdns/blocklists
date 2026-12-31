@@ -82,13 +82,20 @@ key is the repository secret `DIST_DEPLOY_KEY`; the workflow token is read-only.
 
 ## Protection of main
 
-The ruleset `main` on the repository blocks force pushes and deletion of `main`, and
-requires the `check` job to pass on a commit before it reaches `main`. This is what makes
-Renovate's automerge wait for the check.
+Two rulesets on the repository apply to `main`:
 
-Two actors are exempt from the required check, because their commits reach `main` before
-the check has run on them: deploy keys (the build's push of `dist/`) and the Fabrica app
-(merges of tickets, which Fabrica has checked itself).
+| Ruleset | Rules | Exempt |
+|---|---|---|
+| `main` | No force push, no deletion. | Nobody. |
+| `main checks` | The `check` job must pass on a commit before it reaches `main`. | Deploy keys and the Fabrica app. |
+
+The required check is what makes Renovate's automerge wait for the check.
+
+A GitHub exemption covers every rule of a ruleset, which is why the required check has a
+ruleset of its own: the two exempt actors can push commits that have not been checked, but
+cannot force-push or delete `main`. They are exempt because their commits reach `main`
+before the check has run on them: the build's push of `dist/` (deploy key), and the merges
+of tickets, which Fabrica has checked itself.
 
 ## Weekly reports
 
