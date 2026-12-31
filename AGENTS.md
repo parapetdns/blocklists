@@ -57,8 +57,9 @@ git restore dist
 1. A pull request runs `--check` only; it does not build. `main` requires that check to pass
    (see "Protection of main" in `docs/notes.md`).
 2. A push to `main` runs `--check`, then `build.py`, and commits `dist/` to `main` if it
-   changed. The build pushes that commit with a deploy key, not the workflow token. Only
-   `--check` runs on the commit it pushes.
+   changed. The build pushes that commit with a deploy key, not the workflow token. The key
+   is a secret of the `dist` environment, which only `main` may use. Only `--check` runs on
+   the commit it pushes.
 3. The catalog serves Parapet Recommended from `dist/` on `main` (raw GitHub URL), so that
    commit publishes it. A bad change reaches users with no further step.
 
