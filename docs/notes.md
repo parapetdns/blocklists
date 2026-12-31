@@ -30,9 +30,10 @@ The result is sorted and written to `dist/parapet-recommended.txt`.
 
 ## When a fetch fails
 
-- **Catalog source:** the build prints a warning, keeps the old count and carries on. A list
-  that has no old count gets `null`. There is no minimum size here: a source that answers
-  with no usable names is counted as 0.
+- **Catalog source:** the build prints a warning, keeps the old `entries`, `updatedOn` and
+  `checkedOn` and carries on. A list that has no old count gets `null`. There is no minimum
+  size here: a source that answers with no usable names is counted as 0, but keeps its old
+  `checkedOn`.
 - **Parapet Recommended source:** if the fetch fails, or the source yields fewer than 1000
   domains, the build stops.
 - **IANA TLD list:** if the fetch fails, or it has fewer than 1000 entries, the build stops.
@@ -48,6 +49,20 @@ A build that stops writes nothing to `dist/`, so the previously published files 
 - For Parapet Recommended it also changes when the list is rewritten with the same count:
   the build compares the file without its first three lines.
 - A new list gets the time of its first build.
+
+## checkedOn
+
+`checkedOn` in `dist/catalog.json` is the UTC time of the last build that downloaded the
+list successfully, in the same format as `updatedOn`.
+
+- For a catalog list it is set when the source downloads and yields at least one name. If
+  the download fails or yields no usable names, the old value is kept.
+- For Parapet Recommended it is set on every completed build.
+- A list that has never been downloaded successfully since this field was added has no
+  `checkedOn`. The field is left out, not set to `null`.
+
+Because of `checkedOn`, `dist/catalog.json` changes on every build, so the daily build now
+always makes a commit. This is expected.
 
 ## Weekly reports
 

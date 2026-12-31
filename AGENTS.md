@@ -9,9 +9,11 @@ shell reports and GitHub Actions workflows.
 - `catalog/<id>.json`: one file per list in the Parapet catalog.
 - `recommended/`: inputs of Parapet Recommended: `sources.json` (community lists),
   `additions.txt` (extra domains) and `exclusions.txt` (entries removed from the sources).
-- `dist/`: built output, `parapet-recommended.txt` and `catalog.json` (entry counts, update times).
+- `dist/`: built output, `parapet-recommended.txt` and `catalog.json` (entry counts, `updatedOn`
+  update times and `checkedOn` times of the last successful download).
 - `docs/`: `notes.md`, notes on how the build and the reports behave.
 - `scripts/`: `build.py` (check and build), `check-redundant.sh`, `check-nxdomain.sh`.
+- `tests/`: unit tests of `build.py`.
 - `.github/workflows/`: `build.yml` and two weekly reports.
 
 ## Checking a change
@@ -19,9 +21,10 @@ shell reports and GitHub Actions workflows.
 ```sh
 python3 scripts/build.py --check       # offline; the only check CI runs on a pull request
 ./scripts/check-redundant.sh --fail    # additions already covered by another addition
+python3 -B -m unittest discover tests  # offline tests of the build; CI does not run them
 ```
 
-There is no test suite. To try a full build (needs network, rewrites `dist/`), then undo it:
+To try a full build (needs network, rewrites `dist/`), then undo it:
 
 ```sh
 python3 scripts/build.py

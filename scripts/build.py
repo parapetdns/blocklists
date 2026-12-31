@@ -159,18 +159,25 @@ def write_catalog(count, changed):
     lists = []
     for f in sorted(CATALOG.glob("*.json")):
         d = json.loads(f.read_text())
+        p = prev.get(d["id"], {})
+        downloaded = False  # true only if the source gave at least one name in this build
         if d["id"] == "parapet-recommended":
             entries = count
+            downloaded = True  # the build has already stopped if one of its sources failed
         else:
             try:
                 entries = sum(1 for _ in parse(fetch(d["source"]["url"])))
+                downloaded = entries > 0
             except Exception as e:  # keep the last known count if a source is down
                 print(f"warn: {d['id']}: {e}", file=sys.stderr)
-                entries = prev.get(d["id"], {}).get("entries")
-        p = prev.get(d["id"], {})
+                entries = p.get("entries")
         same = p.get("entries") == entries and not (d["id"] == "parapet-recommended" and changed)
         updated = p.get("updatedOn") if same else now
-        lists.append({**d, "entries": entries, "updatedOn": updated or now})
+        row = {**d, "entries": entries, "updatedOn": updated or now}
+        checked = now if downloaded else p.get("checkedOn")
+        if checked:
+            row["checkedOn"] = checked
+        lists.append(row)
     cat_path.write_text(json.dumps({"lists": lists}, indent=2) + "\n")
 
 

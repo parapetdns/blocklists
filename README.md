@@ -19,7 +19,7 @@ source of **Parapet Recommended**.
 | `recommended/additions.txt` | Domains Parapet blocks on top of those sources. |
 | `recommended/exclusions.txt` | Entries removed from the sources because they break common sites and apps. |
 | `dist/parapet-recommended.txt` | The built list, one domain per line. |
-| `dist/catalog.json` | The catalog with entry counts and last-updated times. |
+| `dist/catalog.json` | The catalog with entry counts, last-updated times (`updatedOn`) and the time of each list's last successful download (`checkedOn`). |
 
 `dist/` is rebuilt daily by GitHub Actions (`scripts/build.py`). Every entry also blocks
 its subdomains.
