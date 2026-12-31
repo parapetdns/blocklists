@@ -64,6 +64,32 @@ list successfully, in the same format as `updatedOn`.
 Because of `checkedOn`, `dist/catalog.json` changes on every build, so the daily build now
 always makes a commit. This is expected.
 
+## How the build pushes dist/
+
+The build job in `build.yml` commits `dist/` as `github-actions[bot]` with the message
+`chore: rebuild lists` and pushes it with a deploy key that has write access. The private
+key is the repository secret `DIST_DEPLOY_KEY`; the workflow token is read-only.
+
+- A push made with a deploy key starts workflows, unlike a push made with the workflow
+  token. The build job is skipped for a push whose newest commit message starts with
+  `chore: rebuild lists`, or it would build and push again without end. The check job
+  still runs on that commit.
+- Do not start the message of another commit with `chore: rebuild lists`: a push to `main`
+  ending in such a commit is not built until the next build.
+- A pull request runs only the check job and uses no secret.
+- To replace the key: add a new deploy key with write access, set `DIST_DEPLOY_KEY` to its
+  private key, then delete the old deploy key.
+
+## Protection of main
+
+The ruleset `main` on the repository blocks force pushes and deletion of `main`, and
+requires the `check` job to pass on a commit before it reaches `main`. This is what makes
+Renovate's automerge wait for the check.
+
+Two actors are exempt from the required check, because their commits reach `main` before
+the check has run on them: deploy keys (the build's push of `dist/`) and the Fabrica app
+(merges of tickets, which Fabrica has checked itself).
+
 ## Weekly reports
 
 Both run on a schedule and on manual dispatch, and write to the summary of the workflow run.
