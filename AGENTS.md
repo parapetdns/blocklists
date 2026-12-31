@@ -63,5 +63,8 @@ git restore dist
    commit publishes it. A bad change reaches users with no further step.
 
 The build also runs daily (05:17 UTC) and on manual dispatch, so upstream changes are
-published without any merge here. Renovate is set to automerge its pull requests without
-waiting for tests (`renovate.json`).
+published without any merge here.
+
+Renovate is set to automerge its pull requests after their checks pass (`renovate.json`).
+With `platformAutomerge`, GitHub does the merge and is only sure to wait for status checks
+that branch protection or a ruleset on `main` requires.
