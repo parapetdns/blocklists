@@ -24,13 +24,18 @@ jobs:
         run: python3 scripts/build.py --check
 
   build:
-    if: github.event_name != 'pull_request'
+    # The rebuild commit is pushed with a deploy key, so it starts this workflow again.
+    # Skip the build for it: every build changes dist/catalog.json and would loop.
+    if: >-
+      github.event_name != 'pull_request' &&
+      !(github.event_name == 'push' &&
+        startsWith(github.event.head_commit.message, 'chore: rebuild lists'))
     needs: check
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
     steps:
       - uses: actions/checkout@v7
+        with:
+          ssh-key: ${{ secrets.DIST_DEPLOY_KEY }}
       - name: Build dist/
         run: python3 scripts/build.py
       - name: Commit if changed
