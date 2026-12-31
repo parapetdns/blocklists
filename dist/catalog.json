@@ -11,7 +11,8 @@
         "url": "https://raw.githubusercontent.com/badmojr/1Hosts/master/Lite/domains.wildcards"
       },
       "entries": 102259,
-      "updatedOn": "2026-11-29T17:59:24Z"
+      "updatedOn": "2026-11-29T17:59:24Z",
+      "checkedOn": "2026-12-31T19:39:15Z"
     },
     {
       "id": "hagezi-doh-vpn-proxy-bypass",
@@ -24,7 +25,8 @@
         "url": "https://hagezi-mirror.dnsbunker.org/wildcard/doh-vpn-proxy-bypass-onlydomains.txt"
       },
       "entries": 15423,
-      "updatedOn": "2026-12-31T17:24:21Z"
+      "updatedOn": "2026-12-31T17:24:21Z",
+      "checkedOn": "2026-12-31T19:39:15Z"
     },
     {
       "id": "hagezi-doh",
@@ -36,8 +38,9 @@
       "source": {
         "url": "https://hagezi-mirror.dnsbunker.org/wildcard/doh-onlydomains.txt"
       },
-      "entries": 3564,
-      "updatedOn": "2026-12-30T12:50:29Z"
+      "entries": 3563,
+      "updatedOn": "2026-12-31T19:39:15Z",
+      "checkedOn": "2026-12-31T19:39:15Z"
     },
     {
       "id": "hagezi-light",
@@ -49,8 +52,9 @@
       "source": {
         "url": "https://hagezi-mirror.dnsbunker.org/wildcard/light-onlydomains.txt"
       },
-      "entries": 102112,
-      "updatedOn": "2026-12-31T17:24:21Z"
+      "entries": 102121,
+      "updatedOn": "2026-12-31T19:39:15Z",
+      "checkedOn": "2026-12-31T19:39:15Z"
     },
     {
       "id": "hagezi-normal",
@@ -62,8 +66,9 @@
       "source": {
         "url": "https://hagezi-mirror.dnsbunker.org/wildcard/multi-onlydomains.txt"
       },
-      "entries": 197685,
-      "updatedOn": "2026-12-31T17:24:21Z"
+      "entries": 197749,
+      "updatedOn": "2026-12-31T19:39:15Z",
+      "checkedOn": "2026-12-31T19:39:15Z"
     },
     {
       "id": "hagezi-nrd-7",
@@ -76,7 +81,8 @@
         "url": "https://hagezi-mirror.dnsbunker.org/domains/nrd7.txt"
       },
       "entries": 2938768,
-      "updatedOn": "2026-12-31T17:24:21Z"
+      "updatedOn": "2026-12-31T17:24:21Z",
+      "checkedOn": "2026-12-31T19:39:15Z"
     },
     {
       "id": "hagezi-pro-plus",
@@ -88,8 +94,9 @@
       "source": {
         "url": "https://hagezi-mirror.dnsbunker.org/wildcard/pro.plus-onlydomains.txt"
       },
-      "entries": 284754,
-      "updatedOn": "2026-12-31T17:24:21Z"
+      "entries": 285045,
+      "updatedOn": "2026-12-31T19:39:15Z",
+      "checkedOn": "2026-12-31T19:39:15Z"
     },
     {
       "id": "hagezi-pro",
@@ -101,8 +108,9 @@
       "source": {
         "url": "https://hagezi-mirror.dnsbunker.org/wildcard/pro-onlydomains.txt"
       },
-      "entries": 242583,
-      "updatedOn": "2026-12-31T17:24:21Z"
+      "entries": 242694,
+      "updatedOn": "2026-12-31T19:39:15Z",
+      "checkedOn": "2026-12-31T19:39:15Z"
     },
     {
       "id": "hagezi-tif",
@@ -114,8 +122,9 @@
       "source": {
         "url": "https://hagezi-mirror.dnsbunker.org/wildcard/tif-onlydomains.txt"
       },
-      "entries": 1000238,
-      "updatedOn": "2026-12-31T17:24:21Z"
+      "entries": 1000036,
+      "updatedOn": "2026-12-31T19:39:15Z",
+      "checkedOn": "2026-12-31T19:39:15Z"
     },
     {
       "id": "hagezi-ultimate",
@@ -127,8 +136,9 @@
       "source": {
         "url": "https://hagezi-mirror.dnsbunker.org/wildcard/ultimate-onlydomains.txt"
       },
-      "entries": 310582,
-      "updatedOn": "2026-12-31T17:24:21Z"
+      "entries": 310883,
+      "updatedOn": "2026-12-31T19:39:15Z",
+      "checkedOn": "2026-12-31T19:39:15Z"
     },
     {
       "id": "oisd-big",
@@ -140,8 +150,9 @@
       "source": {
         "url": "https://big.oisd.nl/domainswild2"
       },
-      "entries": 220790,
-      "updatedOn": "2026-12-31T17:24:21Z"
+      "entries": 220847,
+      "updatedOn": "2026-12-31T19:39:15Z",
+      "checkedOn": "2026-12-31T19:39:15Z"
     },
     {
       "id": "oisd-small",
@@ -153,8 +164,9 @@
       "source": {
         "url": "https://small.oisd.nl/domainswild2"
       },
-      "entries": 71505,
-      "updatedOn": "2026-12-31T17:24:21Z"
+      "entries": 71563,
+      "updatedOn": "2026-12-31T19:39:15Z",
+      "checkedOn": "2026-12-31T19:39:15Z"
     },
     {
       "id": "parapet-recommended",
@@ -166,8 +178,9 @@
       "source": {
         "url": "https://raw.githubusercontent.com/parapetdns/blocklists/main/dist/parapet-recommended.txt"
       },
-      "entries": 467901,
-      "updatedOn": "2026-12-31T17:24:21Z"
+      "entries": 467462,
+      "updatedOn": "2026-12-31T19:39:15Z",
+      "checkedOn": "2026-12-31T19:39:15Z"
     }
   ]
 }
