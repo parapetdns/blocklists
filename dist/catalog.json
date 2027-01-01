@@ -12,7 +12,7 @@
       },
       "entries": 102259,
       "updatedOn": "2026-11-29T17:59:24Z",
-      "checkedOn": "2026-12-31T22:51:41Z"
+      "checkedOn": "2027-01-01T13:39:21Z"
     },
     {
       "id": "hagezi-doh-vpn-proxy-bypass",
@@ -24,9 +24,9 @@
       "source": {
         "url": "https://hagezi-mirror.dnsbunker.org/wildcard/doh-vpn-proxy-bypass-onlydomains.txt"
       },
-      "entries": 15423,
-      "updatedOn": "2026-12-31T17:24:21Z",
-      "checkedOn": "2026-12-31T22:51:41Z"
+      "entries": 15424,
+      "updatedOn": "2027-01-01T13:39:21Z",
+      "checkedOn": "2027-01-01T13:39:21Z"
     },
     {
       "id": "hagezi-doh",
@@ -38,9 +38,9 @@
       "source": {
         "url": "https://hagezi-mirror.dnsbunker.org/wildcard/doh-onlydomains.txt"
       },
-      "entries": 3563,
-      "updatedOn": "2026-12-31T19:39:15Z",
-      "checkedOn": "2026-12-31T22:51:41Z"
+      "entries": 3562,
+      "updatedOn": "2027-01-01T13:39:21Z",
+      "checkedOn": "2027-01-01T13:39:21Z"
     },
     {
       "id": "hagezi-light",
@@ -52,9 +52,9 @@
       "source": {
         "url": "https://hagezi-mirror.dnsbunker.org/wildcard/light-onlydomains.txt"
       },
-      "entries": 102121,
-      "updatedOn": "2026-12-31T19:39:15Z",
-      "checkedOn": "2026-12-31T22:51:41Z"
+      "entries": 102135,
+      "updatedOn": "2027-01-01T13:39:21Z",
+      "checkedOn": "2027-01-01T13:39:21Z"
     },
     {
       "id": "hagezi-normal",
@@ -66,9 +66,9 @@
       "source": {
         "url": "https://hagezi-mirror.dnsbunker.org/wildcard/multi-onlydomains.txt"
       },
-      "entries": 197749,
-      "updatedOn": "2026-12-31T19:39:15Z",
-      "checkedOn": "2026-12-31T22:51:41Z"
+      "entries": 197919,
+      "updatedOn": "2027-01-01T13:39:21Z",
+      "checkedOn": "2027-01-01T13:39:21Z"
     },
     {
       "id": "hagezi-nrd-7",
@@ -80,9 +80,9 @@
       "source": {
         "url": "https://hagezi-mirror.dnsbunker.org/domains/nrd7.txt"
       },
-      "entries": 2938768,
-      "updatedOn": "2026-12-31T17:24:21Z",
-      "checkedOn": "2026-12-31T22:51:41Z"
+      "entries": 3099880,
+      "updatedOn": "2027-01-01T13:39:21Z",
+      "checkedOn": "2027-01-01T13:39:21Z"
     },
     {
       "id": "hagezi-pro-plus",
@@ -94,9 +94,9 @@
       "source": {
         "url": "https://hagezi-mirror.dnsbunker.org/wildcard/pro.plus-onlydomains.txt"
       },
-      "entries": 285045,
-      "updatedOn": "2026-12-31T19:39:15Z",
-      "checkedOn": "2026-12-31T22:51:41Z"
+      "entries": 285280,
+      "updatedOn": "2027-01-01T13:39:21Z",
+      "checkedOn": "2027-01-01T13:39:21Z"
     },
     {
       "id": "hagezi-pro",
@@ -108,9 +108,9 @@
       "source": {
         "url": "https://hagezi-mirror.dnsbunker.org/wildcard/pro-onlydomains.txt"
       },
-      "entries": 242694,
-      "updatedOn": "2026-12-31T19:39:15Z",
-      "checkedOn": "2026-12-31T22:51:41Z"
+      "entries": 242668,
+      "updatedOn": "2027-01-01T13:39:21Z",
+      "checkedOn": "2027-01-01T13:39:21Z"
     },
     {
       "id": "hagezi-tif",
@@ -122,9 +122,9 @@
       "source": {
         "url": "https://hagezi-mirror.dnsbunker.org/wildcard/tif-onlydomains.txt"
       },
-      "entries": 1000036,
-      "updatedOn": "2026-12-31T19:39:15Z",
-      "checkedOn": "2026-12-31T22:51:41Z"
+      "entries": 1000700,
+      "updatedOn": "2027-01-01T13:39:21Z",
+      "checkedOn": "2027-01-01T13:39:21Z"
     },
     {
       "id": "hagezi-ultimate",
@@ -136,9 +136,9 @@
       "source": {
         "url": "https://hagezi-mirror.dnsbunker.org/wildcard/ultimate-onlydomains.txt"
       },
-      "entries": 310883,
-      "updatedOn": "2026-12-31T19:39:15Z",
-      "checkedOn": "2026-12-31T22:51:41Z"
+      "entries": 311309,
+      "updatedOn": "2027-01-01T13:39:21Z",
+      "checkedOn": "2027-01-01T13:39:21Z"
     },
     {
       "id": "oisd-big",
@@ -150,9 +150,9 @@
       "source": {
         "url": "https://big.oisd.nl/domainswild2"
       },
-      "entries": 220932,
-      "updatedOn": "2026-12-31T22:15:04Z",
-      "checkedOn": "2026-12-31T22:51:41Z"
+      "entries": 212254,
+      "updatedOn": "2027-01-01T13:39:21Z",
+      "checkedOn": "2027-01-01T13:39:21Z"
     },
     {
       "id": "oisd-small",
@@ -164,9 +164,9 @@
       "source": {
         "url": "https://small.oisd.nl/domainswild2"
       },
-      "entries": 71561,
-      "updatedOn": "2026-12-31T22:15:04Z",
-      "checkedOn": "2026-12-31T22:51:41Z"
+      "entries": 70693,
+      "updatedOn": "2027-01-01T13:39:21Z",
+      "checkedOn": "2027-01-01T13:39:21Z"
     },
     {
       "id": "parapet-recommended",
@@ -178,9 +178,9 @@
       "source": {
         "url": "https://raw.githubusercontent.com/parapetdns/blocklists/main/dist/parapet-recommended.txt"
       },
-      "entries": 467462,
-      "updatedOn": "2026-12-31T19:39:15Z",
-      "checkedOn": "2026-12-31T22:51:41Z"
+      "entries": 464963,
+      "updatedOn": "2027-01-01T13:39:21Z",
+      "checkedOn": "2027-01-01T13:39:21Z"
     }
   ]
 }
